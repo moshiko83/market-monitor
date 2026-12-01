@@ -1,18 +1,18 @@
 {
-  "generated": "2026-11-28T19:03:45+00:00",
+  "generated": "2026-12-01T00:16:16+00:00",
   "metrics": {
     "oil_wti": {
-      "num": "83.08",
+      "num": "82.44",
       "chg": "flat d/d",
       "dir": "flat",
-      "asOf": "Nov 27",
+      "asOf": "Dec 1",
       "q": "live"
     },
     "diesel_ulsd": {
-      "num": "3.675",
-      "chg": "−1.1% d/d",
-      "dir": "down",
-      "asOf": "Nov 27",
+      "num": "3.589",
+      "chg": "flat d/d",
+      "dir": "flat",
+      "asOf": "Dec 1",
       "q": "live"
     },
     "diesel_retail": {
@@ -93,10 +93,10 @@
       "q": "proxy"
     },
     "natgas": {
-      "num": "3.49",
+      "num": "3.41",
       "chg": "flat d/d",
       "dir": "flat",
-      "asOf": "Nov 27",
+      "asOf": "Dec 1",
       "q": "live"
     },
     "sulfuric": {
@@ -114,10 +114,10 @@
       "q": "lagged"
     },
     "copper_comex": {
-      "num": "5.60",
-      "chg": "+1.5% d/d",
-      "dir": "up",
-      "asOf": "Nov 27",
+      "num": "5.56",
+      "chg": "flat d/d",
+      "dir": "flat",
+      "asOf": "Dec 1",
       "q": "live",
       "avg": "6.18"
     },
@@ -185,66 +185,66 @@
       "q": "lagged"
     },
     "eurusd": {
-      "num": "1.0939",
-      "chg": "−0.3% d/d",
-      "dir": "down",
-      "asOf": "Nov 27",
+      "num": "1.0886",
+      "chg": "flat d/d",
+      "dir": "flat",
+      "asOf": "Dec 1",
       "q": "live"
     },
     "usdmxn": {
-      "num": "19.63",
-      "chg": "−0.4% d/d",
-      "dir": "down",
-      "asOf": "Nov 27",
+      "num": "19.68",
+      "chg": "flat d/d",
+      "dir": "flat",
+      "asOf": "Dec 1",
       "q": "live"
     },
     "usdcny": {
-      "num": "6.6449",
-      "chg": "flat d/d",
-      "dir": "flat",
-      "asOf": "Nov 28",
+      "num": "6.6418",
+      "chg": "−0.3% d/d",
+      "dir": "down",
+      "asOf": "Nov 30",
       "q": "live"
     },
     "milk": {
-      "num": "17.33",
-      "chg": "−2.5% d/d",
-      "dir": "down",
-      "asOf": "Nov 25",
+      "num": "17.27",
+      "chg": "flat d/d",
+      "dir": "flat",
+      "asOf": "Nov 30",
       "q": "live"
     },
     "corn": {
-      "num": "4.63",
-      "chg": "+3.6% d/d",
+      "num": "4.56",
+      "chg": "+2.1% d/d",
       "dir": "up",
-      "asOf": "Nov 27",
+      "asOf": "Nov 30",
       "q": "live"
     },
     "soy": {
-      "num": "12.66",
-      "chg": "+1.8% d/d",
-      "dir": "up",
-      "asOf": "Nov 27",
+      "num": "12.60",
+      "chg": "−0.5% d/d",
+      "dir": "down",
+      "asOf": "Nov 30",
       "q": "live"
     },
     "wheat": {
-      "num": "5.91",
-      "chg": "+4.3% d/d",
+      "num": "5.88",
+      "chg": "+3.8% d/d",
       "dir": "up",
-      "asOf": "Nov 27",
+      "asOf": "Nov 30",
       "q": "live"
     },
     "live_cattle": {
-      "num": "228.12",
-      "chg": "+1.7% d/d",
-      "dir": "up",
-      "asOf": "Nov 27",
+      "num": "227.18",
+      "chg": "flat d/d",
+      "dir": "flat",
+      "asOf": "Nov 30",
       "q": "live"
     },
     "feeder_cattle": {
-      "num": "331.20",
+      "num": "328.35",
       "chg": "flat d/d",
       "dir": "flat",
-      "asOf": "Nov 27",
+      "asOf": "Nov 30",
       "q": "live"
     }
   }
