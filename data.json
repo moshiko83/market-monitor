@@ -98,6 +98,20 @@
       "dir": "up",
       "asOf": "Sep 2026",
       "q": "lagged"
+    },
+    "copper_lme": {
+      "num": "12,089",
+      "chg": "cash 12,027",
+      "dir": "flat",
+      "asOf": "Dec 7",
+      "q": "lagged"
+    },
+    "zinc_lme": {
+      "num": "3,470",
+      "chg": "cash 3,473",
+      "dir": "flat",
+      "asOf": "Dec 7",
+      "q": "lagged"
     }
   }
 }
