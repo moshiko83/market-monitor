@@ -100,17 +100,17 @@
       "q": "lagged"
     },
     "copper_lme": {
-      "num": "12,089",
-      "chg": "cash 12,027",
+      "num": "12,167",
+      "chg": "cash 12,122",
       "dir": "flat",
-      "asOf": "Dec 7",
+      "asOf": "Dec 8",
       "q": "lagged"
     },
     "zinc_lme": {
-      "num": "3,470",
-      "chg": "cash 3,473",
+      "num": "3,463",
+      "chg": "cash 3,466",
       "dir": "flat",
-      "asOf": "Dec 7",
+      "asOf": "Dec 8",
       "q": "lagged"
     }
   }
