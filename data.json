@@ -1,36 +1,36 @@
 {
-  "generated": "2026-12-12T04:25:58+00:00",
+  "generated": "2026-12-13T03:10:31+00:00",
   "metrics": {
     "natgas": {
-      "num": "4.00",
+      "num": "3.97",
       "chg": "flat d/d",
       "dir": "flat",
       "asOf": "Dec 11",
       "q": "live"
     },
     "copper_comex": {
-      "num": "5.49",
-      "chg": "flat d/d",
-      "dir": "flat",
+      "num": "5.46",
+      "chg": "+1.4% d/d",
+      "dir": "up",
       "asOf": "Dec 11",
       "q": "live"
     },
     "milk": {
       "num": "16.79",
-      "chg": "flat d/d",
-      "dir": "flat",
+      "chg": "−2.3% d/d",
+      "dir": "down",
       "asOf": "Dec 11",
       "q": "live"
     },
     "corn": {
-      "num": "4.45",
-      "chg": "+3.0% d/d",
+      "num": "4.44",
+      "chg": "+3.9% d/d",
       "dir": "up",
       "asOf": "Dec 11",
       "q": "live"
     },
     "soy": {
-      "num": "12.65",
+      "num": "12.64",
       "chg": "−0.6% d/d",
       "dir": "down",
       "asOf": "Dec 11",
@@ -38,14 +38,14 @@
     },
     "wheat": {
       "num": "5.60",
-      "chg": "+3.5% d/d",
+      "chg": "+4.8% d/d",
       "dir": "up",
       "asOf": "Dec 11",
       "q": "live"
     },
     "live_cattle": {
       "num": "219.38",
-      "chg": "+0.6% d/d",
+      "chg": "+1.4% d/d",
       "dir": "up",
       "asOf": "Dec 11",
       "q": "live"
@@ -58,14 +58,14 @@
       "q": "live"
     },
     "oil_wti": {
-      "num": "76.95",
+      "num": "77.20",
       "chg": "flat d/d",
       "dir": "flat",
       "asOf": "Dec 11",
       "q": "live"
     },
     "diesel_ulsd": {
-      "num": "3.202",
+      "num": "3.219",
       "chg": "flat d/d",
       "dir": "flat",
       "asOf": "Dec 11",
@@ -86,10 +86,10 @@
       "q": "live"
     },
     "usdcny": {
-      "num": "6.6762",
+      "num": "6.6723",
       "chg": "flat d/d",
       "dir": "flat",
-      "asOf": "Dec 12",
+      "asOf": "Dec 13",
       "q": "live"
     },
     "map_fob": {
