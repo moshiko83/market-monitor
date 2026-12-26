@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T17:54:02+00:00",
+  "generated": "2026-12-26T16:56:42+00:00",
   "metrics": {
     "natgas": {
       "num": "3.12",
@@ -72,24 +72,24 @@
       "q": "live"
     },
     "eurusd": {
-      "num": "1.0716",
-      "chg": "flat d/d",
-      "dir": "flat",
+      "num": "1.0704",
+      "chg": "+0.3% d/d",
+      "dir": "up",
       "asOf": "Dec 25",
       "q": "live"
     },
     "usdmxn": {
-      "num": "19.84",
+      "num": "19.85",
       "chg": "flat d/d",
       "dir": "flat",
-      "asOf": "Dec 25",
+      "asOf": "Dec 26",
       "q": "live"
     },
     "usdcny": {
-      "num": "6.6702",
+      "num": "6.6713",
       "chg": "flat d/d",
       "dir": "flat",
-      "asOf": "Dec 25",
+      "asOf": "Dec 26",
       "q": "live"
     },
     "map_fob": {
