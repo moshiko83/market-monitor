@@ -1,95 +1,95 @@
 {
-  "generated": "2026-12-30T22:53:57+00:00",
+  "generated": "2026-12-31T18:56:37+00:00",
   "metrics": {
     "natgas": {
-      "num": "2.76",
+      "num": "2.68",
       "chg": "flat d/d",
       "dir": "flat",
-      "asOf": "Dec 30",
+      "asOf": "Dec 31",
       "q": "live"
     },
     "copper_comex": {
-      "num": "5.51",
+      "num": "6.03",
       "chg": "flat d/d",
       "dir": "flat",
-      "asOf": "Dec 30",
+      "asOf": "Dec 31",
       "q": "live"
     },
     "milk": {
-      "num": "15.93",
+      "num": "16.04",
       "chg": "flat d/d",
       "dir": "flat",
-      "asOf": "Dec 30",
+      "asOf": "Dec 31",
       "q": "live"
     },
     "corn": {
-      "num": "4.44",
-      "chg": "−0.4% d/d",
+      "num": "4.42",
+      "chg": "−0.5% d/d",
       "dir": "down",
-      "asOf": "Dec 30",
+      "asOf": "Dec 31",
       "q": "live"
     },
     "soy": {
-      "num": "12.60",
-      "chg": "−0.5% d/d",
-      "dir": "down",
-      "asOf": "Dec 30",
+      "num": "12.69",
+      "chg": "+0.2% d/d",
+      "dir": "up",
+      "asOf": "Dec 31",
       "q": "live"
     },
     "wheat": {
-      "num": "5.52",
-      "chg": "+0.7% d/d",
-      "dir": "up",
-      "asOf": "Dec 30",
+      "num": "5.45",
+      "chg": "−1.1% d/d",
+      "dir": "down",
+      "asOf": "Dec 31",
       "q": "live"
     },
     "live_cattle": {
-      "num": "228.07",
+      "num": "228.15",
       "chg": "flat d/d",
       "dir": "flat",
-      "asOf": "Dec 30",
+      "asOf": "Dec 31",
       "q": "live"
     },
     "feeder_cattle": {
-      "num": "325.07",
+      "num": "326.40",
       "chg": "flat d/d",
       "dir": "flat",
-      "asOf": "Dec 30",
+      "asOf": "Dec 31",
       "q": "live"
     },
     "oil_wti": {
-      "num": "77.43",
+      "num": "80.56",
       "chg": "flat d/d",
       "dir": "flat",
-      "asOf": "Dec 30",
+      "asOf": "Dec 31",
       "q": "live"
     },
     "diesel_ulsd": {
-      "num": "3.033",
+      "num": "3.140",
       "chg": "flat d/d",
       "dir": "flat",
-      "asOf": "Dec 30",
+      "asOf": "Dec 31",
       "q": "live"
     },
     "eurusd": {
-      "num": "1.0603",
+      "num": "1.0550",
       "chg": "flat d/d",
       "dir": "flat",
-      "asOf": "Dec 30",
+      "asOf": "Dec 31",
       "q": "live"
     },
     "usdmxn": {
-      "num": "20.00",
+      "num": "20.03",
       "chg": "flat d/d",
       "dir": "flat",
-      "asOf": "Dec 30",
+      "asOf": "Dec 31",
       "q": "live"
     },
     "usdcny": {
-      "num": "6.6532",
+      "num": "6.6543",
       "chg": "flat d/d",
       "dir": "flat",
-      "asOf": "Dec 30",
+      "asOf": "Dec 31",
       "q": "live"
     },
     "map_fob": {
